@@ -2,7 +2,7 @@
 
 Software Development Engineer at Karpuragaurai Technologies, building full-stack applications and AI-powered solutions using Next.js, React, Node.js, Express, Flask, FastAPI, PostgreSQL, Prisma, and MongoDB.
 
-Recently built **TradhaLab**, a paper-trading platform featuring live market data, interactive charts, historical market replay, trade journaling, and performance analytics to help traders practise strategies and develop disciplined trading habits. Launched the beta and reached 400+ users.
+Recently built **TradhaLab**, a paper-trading platform featuring live market data, interactive charts, historical market replay, trade journaling, and performance analytics to help traders practise strategies and develop disciplined trading habits. Launched the beta and reached 700+ users.
 
 Also developed **SahiHisab**, a live accounting SaaS for small businesses with subscription tiers and Razorpay payments; a Spotify clone using microservices deployed on AWS EC2; and **LiveSphere**, a real-time video platform supporting video calls and screen sharing.
 
